@@ -1,0 +1,1206 @@
+[
+ {
+  "title": "Tugas like dan subscribe berkomisi",
+  "description": "Nomor tak dikenal mengirim WhatsApp: \"Halo, kami butuh 20 orang untuk tugas like dan subscribe video. Komisi Rp50.000 per tugas, tanpa pengalaman. Balas YA untuk dapat link grup Telegram.\"",
+  "category": "pekerjaan-palsu",
+  "difficulty": "EASY",
+  "explanation": "Tugas mudah berkomisi besar tanpa seleksi adalah modus kerja paruh waktu palsu. Biasanya korban diberi komisi kecil di awal, lalu diminta deposit yang lebih besar dan tidak bisa ditarik. Cara aman: abaikan, blokir, dan laporkan.",
+  "options": [
+   {
+    "text": "Balas YA dan masuk grup untuk melihat dulu seperti apa tugasnya",
+    "isCorrect": false,
+    "feedback": "Masuk grup membuka pintu bagi pelaku untuk membujuk dan menekan kamu lebih lanjut."
+   },
+   {
+    "text": "Abaikan pesan, blokir nomor, lalu laporkan",
+    "isCorrect": true
+   },
+   {
+    "text": "Minta mereka mengirim kontrak kerja dulu baru ikut",
+    "isCorrect": false,
+    "feedback": "Dokumen kontrak mudah dipalsukan. Masalah utamanya adalah penawaran yang tidak wajar sejak awal."
+   },
+   {
+    "text": "Teruskan ke teman supaya mereka juga dapat penghasilan",
+    "isCorrect": false,
+    "feedback": "Meneruskan pesan justru menyebarkan modus penipuan ke orang lain."
+   }
+  ]
+ },
+ {
+  "title": "Ini nomor baru Mama",
+  "description": "Pesan dari nomor baru: \"Nak, ini Mama pakai nomor baru, HP lama rusak. Tolong transfer Rp2.000.000 dulu ke rekening ini ya, nanti Mama ganti. Jangan bilang Papa dulu.\"",
+  "category": "penyamaran",
+  "difficulty": "EASY",
+  "explanation": "Kombinasi nomor baru, permintaan uang mendesak, dan permintaan merahasiakan adalah ciri khas penyamaran kerabat. Verifikasi lewat nomor lama atau anggota keluarga lain sebelum mengirim apa pun.",
+  "options": [
+   {
+    "text": "Langsung transfer karena itu ibu sendiri dan sepertinya mendesak",
+    "isCorrect": false,
+    "feedback": "Tidak ada bukti bahwa pengirim benar ibumu. Ini justru yang diincar pelaku."
+   },
+   {
+    "text": "Hubungi nomor lama Mama atau tanya Papa/saudara sebelum melakukan apa pun",
+    "isCorrect": true
+   },
+   {
+    "text": "Balas dan minta Mama mengirim foto selfie sebagai bukti",
+    "isCorrect": false,
+    "feedback": "Foto bisa diambil dari media sosial. Verifikasi harus lewat kanal yang sudah kamu kenal."
+   },
+   {
+    "text": "Transfer separuh dulu, sisanya setelah Mama menelepon",
+    "isCorrect": false,
+    "feedback": "Mengirim sebagian tetap berarti kehilangan uang kepada penipu."
+   }
+  ]
+ },
+ {
+  "title": "Menang undian Rp100 juta",
+  "description": "SMS masuk: \"Selamat! Nomor Anda terpilih memenangkan Rp100 juta dari undian Bank Nusantara. Klaim di http://hadiah-nusantara-promo.xyz sebelum 24 jam.\" Kamu tidak pernah ikut undian apa pun.",
+  "category": "hadiah-undian",
+  "difficulty": "EASY",
+  "explanation": "Undian yang tidak pernah kamu ikuti tidak mungkin kamu menangkan. Domain berakhiran .xyz dan batas waktu 24 jam adalah tanda tambahan. Jangan buka tautan; hapus dan laporkan pesan.",
+  "options": [
+   {
+    "text": "Buka tautan, tidak ada ruginya melihat",
+    "isCorrect": false,
+    "feedback": "Membuka tautan bisa mengarah ke halaman pencuri data atau pemasangan malware."
+   },
+   {
+    "text": "Hapus pesan dan laporkan sebagai spam atau penipuan",
+    "isCorrect": true
+   },
+   {
+    "text": "Balas SMS dan tanyakan cara pengambilan hadiah",
+    "isCorrect": false,
+    "feedback": "Membalas menandakan nomormu aktif dan mudah dibujuk."
+   },
+   {
+    "text": "Isi data diri di tautan, tapi jangan masukkan PIN",
+    "isCorrect": false,
+    "feedback": "Data pribadi saja sudah cukup dipakai untuk penyalahgunaan identitas."
+   }
+  ]
+ },
+ {
+  "title": "Akun e-wallet akan dibekukan",
+  "description": "Email berjudul \"Tindakan segera: akun Anda akan dibekukan\" berisi tombol \"Verifikasi sekarang\" yang mengarah ke dompetku-verifikasi.support. Kamu memang punya akun e-wallet tersebut.",
+  "category": "phishing",
+  "difficulty": "MEDIUM",
+  "explanation": "Pesan resmi tidak mengancam pembekuan lewat tautan sembarang. Cara aman: buka aplikasi atau situs resmi secara manual dan periksa notifikasi di dalamnya. Domain .support yang tidak sama dengan domain resmi adalah tanda phishing.",
+  "options": [
+   {
+    "text": "Klik tombol verifikasi agar akun tidak dibekukan",
+    "isCorrect": false,
+    "feedback": "Tombol tersebut mengarah ke halaman palsu yang dirancang mencuri login dan OTP."
+   },
+   {
+    "text": "Buka aplikasi resmi sendiri dan cek notifikasi akun di sana",
+    "isCorrect": true
+   },
+   {
+    "text": "Balas email dan minta penjelasan",
+    "isCorrect": false,
+    "feedback": "Alamat balasan dikendalikan pelaku. Jangan berinteraksi lewat pesan tersebut."
+   },
+   {
+    "text": "Klik tautan tetapi jangan isi apa pun",
+    "isCorrect": false,
+    "feedback": "Sekadar membuka tautan tetap berisiko, dan sebagian halaman memicu unduhan otomatis."
+   }
+  ]
+ },
+ {
+  "title": "Petugas bank minta kode OTP",
+  "description": "Seseorang menelepon mengaku petugas bank: \"Ada transaksi mencurigakan di rekening Anda. Untuk membatalkannya, sebutkan kode OTP yang baru kami kirim ke SMS Anda.\"",
+  "category": "permintaan-otp",
+  "difficulty": "EASY",
+  "explanation": "OTP bersifat rahasia dan tidak pernah diminta oleh bank. OTP yang masuk sebenarnya adalah kode untuk menyetujui transaksi atau login yang sedang dilakukan pelaku. Tutup telepon dan hubungi bank lewat nomor resmi.",
+  "options": [
+   {
+    "text": "Sebutkan OTP agar transaksi mencurigakan segera dibatalkan",
+    "isCorrect": false,
+    "feedback": "Dengan OTP itu pelaku justru menyelesaikan transaksi atau mengambil alih akunmu."
+   },
+   {
+    "text": "Tutup telepon, jangan beri OTP, lalu hubungi bank lewat nomor resmi",
+    "isCorrect": true
+   },
+   {
+    "text": "Minta nama dan ID petugas, lalu sebutkan OTP jika terdengar meyakinkan",
+    "isCorrect": false,
+    "feedback": "Nama dan ID bisa dikarang. Prinsipnya OTP tidak boleh dibagikan siapa pun."
+   },
+   {
+    "text": "Sebutkan hanya tiga digit pertama OTP",
+    "isCorrect": false,
+    "feedback": "Potongan kode tetap membantu pelaku, terutama bila dikombinasikan dengan data lain."
+   }
+  ]
+ },
+ {
+  "title": "Robot trading untung 5% per hari",
+  "description": "Teman lama mengirim chat: \"Aku dapat profit 5% per hari dari robot trading. Deposit mulai Rp500 ribu, bisa ditarik kapan saja. Ini bukti saldo aku.\" Ia mengajak kamu bergabung dan mendapat bonus jika mengajak teman.",
+  "category": "investasi",
+  "difficulty": "MEDIUM",
+  "explanation": "Untung pasti harian dan bonus rekrutmen adalah ciri investasi bodong. Akun teman bisa saja diretas atau temanmu sendiri sudah menjadi korban. Cek legalitas penawaran di OJK dan Bappebti sebelum menaruh uang.",
+  "options": [
+   {
+    "text": "Ikut dengan deposit kecil sebagai percobaan",
+    "isCorrect": false,
+    "feedback": "Skema ini biasanya memberi untung kecil di awal agar korban menaruh dana lebih besar."
+   },
+   {
+    "text": "Tidak ikut, tanyakan ke temanmu soal legalitasnya, dan cek ke OJK/Bappebti",
+    "isCorrect": true
+   },
+   {
+    "text": "Ikut karena yang mengajak teman dekat, jadi aman",
+    "isCorrect": false,
+    "feedback": "Kedekatan bukan bukti keamanan; teman pun bisa menjadi korban atau diretas."
+   },
+   {
+    "text": "Minta bukti tangkapan layar saldo lain sebelum ikut",
+    "isCorrect": false,
+    "feedback": "Tangkapan layar mudah dipalsukan dan bukan bukti legalitas."
+   }
+  ]
+ },
+ {
+  "title": "Bukti transfer pembeli",
+  "description": "Kamu menjual laptop bekas. Pembeli mengirim tangkapan layar bukti transfer Rp3.500.000 dan mendesak barang dikirim hari ini, tetapi saldo di aplikasi bankmu belum bertambah.",
+  "category": "transaksi",
+  "difficulty": "MEDIUM",
+  "explanation": "Bukti transfer berupa gambar mudah dipalsukan. Satu-satunya bukti adalah dana yang benar-benar masuk pada mutasi rekening resmi. Jangan mengirim barang sebelum itu.",
+  "options": [
+   {
+    "text": "Kirim barang sekarang karena buktinya terlihat asli",
+    "isCorrect": false,
+    "feedback": "Gambar bukti transfer bisa dibuat dalam hitungan menit."
+   },
+   {
+    "text": "Tunggu sampai dana terlihat masuk di mutasi rekening resmi baru kirim barang",
+    "isCorrect": true
+   },
+   {
+    "text": "Minta pembeli mengirim ulang bukti dengan resolusi lebih tinggi",
+    "isCorrect": false,
+    "feedback": "Kualitas gambar tidak menjamin dana masuk."
+   },
+   {
+    "text": "Kirim barang, lalu cek saldo besok",
+    "isCorrect": false,
+    "feedback": "Barang yang sudah dikirim sulit ditarik kembali."
+   }
+  ]
+ },
+ {
+  "title": "Pindah ke WhatsApp tanpa rekber",
+  "description": "Di marketplace, seorang penjual menawarkan ponsel dengan harga jauh di bawah pasar. Ia berkata, \"Kita lanjut di WhatsApp aja ya, transfer langsung tanpa rekber biar lebih murah dan cepat.\"",
+  "category": "transaksi",
+  "difficulty": "MEDIUM",
+  "explanation": "Memindahkan transaksi keluar platform menghilangkan perlindungan pembeli. Harga yang jauh di bawah pasar dan ajakan tanpa rekber adalah kombinasi tanda bahaya.",
+  "options": [
+   {
+    "text": "Setuju agar dapat harga murah",
+    "isCorrect": false,
+    "feedback": "Setelah transfer, penjual bisa menghilang dan platform tidak dapat membantu."
+   },
+   {
+    "text": "Tetap bertransaksi lewat fitur pembayaran resmi platform atau batalkan",
+    "isCorrect": true
+   },
+   {
+    "text": "Transfer separuh dulu sebagai tanda jadi",
+    "isCorrect": false,
+    "feedback": "Separuh uangmu tetap akan hilang bila ini penipuan."
+   },
+   {
+    "text": "Minta foto KTP penjual sebagai jaminan",
+    "isCorrect": false,
+    "feedback": "KTP bisa palsu atau curian dan bukan perlindungan transaksi."
+   }
+  ]
+ },
+ {
+  "title": "Paket tertahan, bayar biaya",
+  "description": "Kamu memang sedang menunggu paket. SMS masuk: \"Paket Anda tertahan di bea cukai. Bayar biaya Rp25.000 di https://cek-paket-bea.top untuk melepaskan.\" Nama ekspedisi tidak disebutkan.",
+  "category": "phishing",
+  "difficulty": "HARD",
+  "explanation": "Penipu memanfaatkan momen saat korban benar-benar menunggu paket. Ekspedisi tidak meminta pembayaran lewat tautan SMS acak, dan nama ekspedisi tidak disebut. Periksa status lewat aplikasi atau situs ekspedisi yang kamu buka sendiri.",
+  "options": [
+   {
+    "text": "Bayar saja karena nominalnya kecil dan kamu memang menunggu paket",
+    "isCorrect": false,
+    "feedback": "Nominal kecil membuat orang lengah; data kartu atau e-wallet yang dimasukkan bisa disalahgunakan."
+   },
+   {
+    "text": "Cek nomor resi lewat aplikasi atau situs resmi ekspedisi yang kamu buka sendiri",
+    "isCorrect": true
+   },
+   {
+    "text": "Balas SMS dan tanyakan paket yang mana",
+    "isCorrect": false,
+    "feedback": "Membalas mengonfirmasi bahwa nomormu aktif."
+   },
+   {
+    "text": "Klik tautan untuk melihat rincian, tanpa membayar",
+    "isCorrect": false,
+    "feedback": "Halaman tersebut bisa mencuri data atau memicu unduhan berbahaya."
+   }
+  ]
+ },
+ {
+  "title": "Rekrutmen via Telegram dengan biaya seragam",
+  "description": "Setelah melamar di situs lowongan, seorang \"HRD\" menghubungimu lewat Telegram. Wawancara dilakukan lewat chat, kamu langsung diterima, lalu diminta transfer Rp350.000 untuk seragam dan medical check yang \"dikembalikan saat gajian\".",
+  "category": "pekerjaan-palsu",
+  "difficulty": "HARD",
+  "explanation": "Meski kamu yang melamar, biaya di muka dan seleksi lewat chat pribadi adalah tanda penipuan. Perusahaan resmi tidak memungut biaya pelamar. Verifikasi lewat situs atau kontak resmi perusahaan yang kamu cari sendiri.",
+  "options": [
+   {
+    "text": "Transfer karena nominalnya kecil dan dijanjikan kembali",
+    "isCorrect": false,
+    "feedback": "Janji pengembalian hampir selalu tidak ditepati."
+   },
+   {
+    "text": "Verifikasi ke kontak atau situs resmi perusahaan, dan menolak membayar biaya apa pun",
+    "isCorrect": true
+   },
+   {
+    "text": "Minta mereka mengirim foto kartu identitas karyawan",
+    "isCorrect": false,
+    "feedback": "Dokumen seperti itu mudah dipalsukan."
+   },
+   {
+    "text": "Bayar hanya setengahnya sebagai bukti keseriusan",
+    "isCorrect": false,
+    "feedback": "Tetap kehilangan uang tanpa jaminan apa pun."
+   }
+  ]
+ },
+ {
+  "title": "Atasan minta beli voucher",
+  "description": "WhatsApp dari nomor baru dengan foto profil atasanmu: \"Saya sedang rapat, tidak bisa telepon. Tolong beli 5 voucher game Rp500.000 dan kirim kodenya ke saya sekarang, nanti saya ganti. Urgent.\"",
+  "category": "penyamaran",
+  "difficulty": "HARD",
+  "explanation": "Foto profil mudah disalin. Alasan tidak bisa menelepon, nomor baru, dan permintaan mendesak adalah pola penyamaran atasan. Konfirmasi lewat kanal yang sudah kamu kenal, misalnya menelepon nomor lama atau bertanya ke rekan kerja.",
+  "options": [
+   {
+    "text": "Beli voucher agar atasan tidak kecewa",
+    "isCorrect": false,
+    "feedback": "Kode voucher yang sudah dikirim tidak bisa ditarik kembali."
+   },
+   {
+    "text": "Konfirmasi lewat nomor lama atau rekan kerja sebelum melakukan apa pun",
+    "isCorrect": true
+   },
+   {
+    "text": "Balas dan minta atasan mengirim foto selfie",
+    "isCorrect": false,
+    "feedback": "Foto bisa dicuri atau dibuat ulang; verifikasi harus lewat kanal terpisah."
+   },
+   {
+    "text": "Beli satu voucher dulu sebagai tes",
+    "isCorrect": false,
+    "feedback": "Tetap merugikan dan menandakan kamu mudah ditekan."
+   }
+  ]
+ },
+ {
+  "title": "Maaf, salah kirim OTP",
+  "description": "Kamu menerima SMS berisi kode OTP yang tidak pernah kamu minta. Beberapa menit kemudian orang tak dikenal mengirim chat: \"Maaf kak, salah kirim OTP ke nomor kakak. Boleh tolong kirim ulang kodenya?\"",
+  "category": "permintaan-otp",
+  "difficulty": "MEDIUM",
+  "explanation": "OTP yang tidak kamu minta berarti ada pihak yang mencoba masuk ke salah satu akunmu atau mendaftarkan nomormu. Jangan kirim kodenya. Ganti password akun penting dan aktifkan verifikasi dua langkah.",
+  "options": [
+   {
+    "text": "Kirim ulang kodenya karena kasihan dan ia sepertinya salah kirim",
+    "isCorrect": false,
+    "feedback": "Dengan kode itu pelaku menyelesaikan pengambilalihan akunmu."
+   },
+   {
+    "text": "Jangan kirim kodenya, ganti password akun penting, dan aktifkan verifikasi dua langkah",
+    "isCorrect": true
+   },
+   {
+    "text": "Kirim kode tapi hapus 2 digit terakhir",
+    "isCorrect": false,
+    "feedback": "Kode yang tidak lengkap tidak berguna bagi korban, tetapi pelaku akan terus mendesak dan kamu tetap terpapar."
+   },
+   {
+    "text": "Abaikan saja tanpa mengecek akunmu",
+    "isCorrect": false,
+    "feedback": "OTP tak diminta adalah peringatan; periksa dan amankan akun."
+   }
+  ]
+ },
+ {
+  "title": "QR code untuk menerima refund",
+  "description": "Kamu menjual barang di marketplace. Pembeli berkata transaksinya gagal dan mengirim QR code: \"Scan QR ini di aplikasi e-wallet untuk menerima refund dari kami.\"",
+  "category": "transaksi",
+  "difficulty": "HARD",
+  "explanation": "Memindai QR pembayaran berarti kamu yang membayar, bukan menerima uang. Untuk menerima dana tidak diperlukan memindai kode dari pihak lain. Gunakan fitur resmi platform untuk refund dan periksa detail sebelum menyetujui apa pun.",
+  "options": [
+   {
+    "text": "Scan QR code karena pembeli bilang itu untuk refund",
+    "isCorrect": false,
+    "feedback": "QR tersebut kemungkinan adalah kode pembayaran sehingga saldomu akan berkurang."
+   },
+   {
+    "text": "Tolak, minta refund diproses lewat fitur resmi platform, dan periksa kembali sebelum menyetujui apa pun",
+    "isCorrect": true
+   },
+   {
+    "text": "Scan QR tetapi batalkan di langkah terakhir",
+    "isCorrect": false,
+    "feedback": "Tidak ada alasan memindai QR dari pihak yang tidak terverifikasi."
+   },
+   {
+    "text": "Kirim tangkapan layar saldo e-wallet agar pembeli bisa memastikan",
+    "isCorrect": false,
+    "feedback": "Informasi saldo bisa membantu pelaku menyesuaikan jumlah penipuan."
+   }
+  ]
+ },
+ {
+  "title": "Undangan pernikahan berbentuk APK",
+  "category": "phishing",
+  "difficulty": "EASY",
+  "description": "Nomor tak dikenal mengirim file \"Undangan_Pernikahan.apk\" dengan pesan: \"Mohon dibuka ya, ditunggu kehadirannya.\" Apa tanda bahaya paling jelas?",
+  "explanation": "File .apk adalah aplikasi. Bila dipasang, ia dapat membaca SMS OTP dan mengambil alih rekening. Jangan unduh atau pasang; hapus dan beri tahu pengirim bila kamu mengenalnya.",
+  "options": [
+   {
+    "text": "Undangan dikirim sebagai file aplikasi (.apk), padahal undangan tidak perlu dipasang",
+    "isCorrect": true
+   },
+   {
+    "text": "Pengirim memakai kata sopan",
+    "feedback": "Kesopanan bukan tanda penipuan dan juga bukan tanda aman.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tidak disebutkan menu makanan",
+    "feedback": "Detail acara bukan ukuran keamanan file.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tidak ada tanda bahaya karena undangan memang biasa dikirim lewat chat",
+    "feedback": "Undangan berupa gambar itu wajar, tetapi file .apk adalah program yang bisa mencuri data.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Resi paket dari kurir",
+  "category": "phishing",
+  "difficulty": "EASY",
+  "description": "Chat masuk: \"Paket Anda tertahan karena alamat tidak lengkap. Cek foto paket di file Resi.apk.\" Kamu memang sedang menunggu kiriman. Apa langkah teraman?",
+  "explanation": "Foto paket tidak pernah berbentuk aplikasi. Status kiriman bisa dicek sendiri dengan nomor resi di kanal resmi.",
+  "options": [
+   {
+    "text": "Jangan buka file; cek nomor resi lewat aplikasi toko atau situs resmi kurir",
+    "isCorrect": true
+   },
+   {
+    "text": "Pasang file karena kebetulan sedang menunggu paket",
+    "feedback": "Kebetulan seperti ini justru yang diandalkan pelaku.",
+    "isCorrect": false
+   },
+   {
+    "text": "Pasang, lalu hapus lagi setelah melihat foto",
+    "feedback": "Malware bisa bekerja sejak pertama dipasang.",
+    "isCorrect": false
+   },
+   {
+    "text": "Balas dengan alamat lengkap dan nomor KTP",
+    "feedback": "Kurir tidak membutuhkan nomor KTP lewat chat.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Notifikasi login yang wajar",
+  "category": "phishing",
+  "difficulty": "MEDIUM",
+  "description": "Kamu baru saja masuk ke akun email di laptop baru. Beberapa detik kemudian aplikasi resmi menampilkan: \"Login baru terdeteksi. Jika ini Anda, tidak perlu tindakan.\" Tidak ada tautan atau permintaan data. Bagaimana menilainya?",
+  "explanation": "Tidak semua notifikasi itu scam. Tanda aman: muncul di aplikasi resmi, sesuai dengan yang baru kamu lakukan, tanpa desakan, tautan asing, atau permintaan data.",
+  "options": [
+   {
+    "text": "Kemungkinan besar wajar karena cocok dengan tindakanmu dan tidak meminta apa pun",
+    "isCorrect": true
+   },
+   {
+    "text": "Pasti penipuan karena menyebut login",
+    "feedback": "Pemberitahuan keamanan adalah fitur normal; nilai dari isi dan konteksnya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Segera kirim password ke pengirim untuk konfirmasi",
+    "feedback": "Password tidak pernah perlu dikirim kepada siapa pun.",
+    "isCorrect": false
+   },
+   {
+    "text": "Hapus akun secepatnya",
+    "feedback": "Tidak perlu. Cukup periksa daftar perangkat bila ragu.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "SMS OTP yang kamu minta sendiri",
+  "category": "permintaan-otp",
+  "difficulty": "EASY",
+  "description": "Kamu sedang membayar belanjaan di aplikasi resmi. Masuk SMS berisi OTP dengan tulisan \"JANGAN berikan kode ini kepada siapa pun\". Apa yang tepat?",
+  "explanation": "OTP sah muncul karena tindakanmu sendiri dan hanya diketik di aplikasi atau situs resmi. Menjadi berbahaya ketika ada orang lain yang memintanya.",
+  "options": [
+   {
+    "text": "Masukkan sendiri di aplikasi resmi yang sedang kamu pakai, jangan dibagikan",
+    "isCorrect": true
+   },
+   {
+    "text": "Abaikan karena semua SMS OTP adalah penipuan",
+    "feedback": "OTP yang kamu minta sendiri adalah pengaman yang sah.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim ke teman untuk disimpan",
+    "feedback": "OTP tidak boleh dibagikan kepada siapa pun.",
+    "isCorrect": false
+   },
+   {
+    "text": "Bacakan ke orang yang menelepon mengaku dari toko",
+    "feedback": "Penelepon yang meminta OTP adalah tanda penipuan.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "OTP masuk tanpa diminta",
+  "category": "permintaan-otp",
+  "difficulty": "MEDIUM",
+  "description": "Tiba-tiba masuk OTP, lalu orang tak dikenal chat: \"Maaf kak, kode saya salah kirim ke nomor kakak, boleh diteruskan?\" Apa yang sebenarnya paling mungkin terjadi?",
+  "explanation": "Modus salah kirim kode dipakai untuk membajak WhatsApp, e-wallet, atau akun lain. Jangan balas dan jangan teruskan kodenya.",
+  "options": [
+   {
+    "text": "Orang itu sedang mencoba masuk atau mengambil alih akun milikmu",
+    "isCorrect": true
+   },
+   {
+    "text": "Benar-benar salah kirim dan aman diteruskan",
+    "feedback": "Kode dikirim ke nomor akun yang sedang diakses, yaitu akunmu.",
+    "isCorrect": false
+   },
+   {
+    "text": "Operator seluler sedang menguji jaringan",
+    "feedback": "Operator tidak meminta kode lewat chat pribadi.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kode itu sudah kedaluwarsa jadi tidak berbahaya",
+    "feedback": "Pelaku meminta saat kode masih berlaku.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Vendor ganti rekening lewat email",
+  "category": "penyamaran",
+  "difficulty": "HARD",
+  "description": "Kamu staf keuangan. Email mirip alamat vendor (beda satu huruf) meminta pembayaran bulan ini dialihkan ke rekening baru, \"segera, hari ini\". Apa yang tepat?",
+  "explanation": "Perubahan rekening harus diverifikasi lewat jalur kedua. Periksa juga alamat pengirim huruf demi huruf.",
+  "options": [
+   {
+    "text": "Konfirmasi ke kontak vendor yang sudah tercatat sebelum mengubah rekening",
+    "isCorrect": true
+   },
+   {
+    "text": "Ubah rekening karena gaya bahasanya sama",
+    "feedback": "Pelaku dapat meniru gaya bahasa dari email lama.",
+    "isCorrect": false
+   },
+   {
+    "text": "Balas email itu untuk bertanya",
+    "feedback": "Balasan akan diterima pengirim palsu.",
+    "isCorrect": false
+   },
+   {
+    "text": "Transfer sebagian ke rekening baru",
+    "feedback": "Dana yang terkirim sulit ditarik.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Teman pinjam uang lewat DM",
+  "category": "penyamaran",
+  "difficulty": "MEDIUM",
+  "description": "Akun media sosial temanmu mengirim DM: \"Pinjam Rp750 ribu dong, rekeningnya atas nama orang lain ya.\" Apa yang sebaiknya dilakukan?",
+  "explanation": "Rekening atas nama orang lain dan permintaan uang lewat DM adalah pola akun dibajak. Verifikasi di kanal berbeda.",
+  "options": [
+   {
+    "text": "Telepon temanmu lewat nomor yang sudah kamu simpan sebelum mengirim uang",
+    "isCorrect": true
+   },
+   {
+    "text": "Transfer karena akunnya asli",
+    "feedback": "Akun asli bisa diretas.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tanya lewat DM yang sama apakah ini benar dia",
+    "feedback": "Jika diretas, pelakulah yang menjawab.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim setengahnya dulu",
+    "feedback": "Uang yang terkirim tetap hilang.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "QRIS tempelan di kotak amal",
+  "category": "transaksi",
+  "difficulty": "MEDIUM",
+  "description": "Kamu akan menyumbang. Stiker QRIS terlihat ditempel di atas stiker lama, dan setelah dipindai nama penerimanya nama pribadi yang tidak terkait. Apa yang tepat?",
+  "explanation": "Selalu cocokkan nama penerima di layar sebelum memasukkan PIN.",
+  "options": [
+   {
+    "text": "Batalkan pembayaran dan beri tahu pengurus tempat tersebut",
+    "isCorrect": true
+   },
+   {
+    "text": "Bayar karena QRIS pasti diverifikasi untuk tempat itu",
+    "feedback": "QR yang sah pun bisa milik orang lain bila ditempel pelaku.",
+    "isCorrect": false
+   },
+   {
+    "text": "Bayar nominal kecil saja",
+    "feedback": "Tetap masuk ke penerima yang salah.",
+    "isCorrect": false
+   },
+   {
+    "text": "Pindai ulang sampai namanya berubah",
+    "feedback": "Kode yang sama akan mengarah ke penerima yang sama.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Penjual minta DP lalu menghilang",
+  "category": "transaksi",
+  "difficulty": "EASY",
+  "description": "Akun baru menjual konsol jauh di bawah harga pasar: \"Banyak yang antre, DP 50% ke rekening pribadi sekarang.\" Mana pilihan terbaik?",
+  "explanation": "Harga terlalu murah, desakan, dan pembayaran di luar platform adalah kombinasi tanda bahaya.",
+  "options": [
+   {
+    "text": "Tolak dan hanya bertransaksi lewat sistem pembayaran resmi marketplace",
+    "isCorrect": true
+   },
+   {
+    "text": "Bayar DP agar tidak keduluan",
+    "feedback": "Rasa takut kehabisan adalah umpannya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Minta foto KTP penjual lalu bayar",
+    "feedback": "KTP yang dikirim bisa milik orang lain.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tawar DP menjadi 25%",
+    "feedback": "Risikonya tetap sama.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Kelebihan transfer",
+  "category": "transaksi",
+  "difficulty": "HARD",
+  "description": "Pembeli mengaku kelebihan transfer Rp500 ribu dan mengirim bukti gambar. Ia meminta selisihnya segera dikembalikan ke rekening lain. Apa langkah yang benar?",
+  "explanation": "Bukti transfer mudah dipalsukan, dan dana yang benar-benar salah kirim diselesaikan lewat bank.",
+  "options": [
+   {
+    "text": "Cek mutasi resmi; bila ragu hubungi bank, jangan kirim uang berdasarkan gambar",
+    "isCorrect": true
+   },
+   {
+    "text": "Kembalikan selisih agar tidak dianggap curang",
+    "feedback": "Bila uang tidak pernah masuk, kamu mengirim uangmu sendiri.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim ke rekening lain yang ia minta",
+    "feedback": "Rekening tujuan berbeda menambah tanda bahaya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim barang sekaligus selisihnya",
+    "feedback": "Kerugiannya menjadi dua kali.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Salah transfer dari orang asing",
+  "category": "transaksi",
+  "difficulty": "HARD",
+  "description": "Dana tak dikenal benar-benar masuk ke rekeningmu. Penelepon meminta dikembalikan ke nomor e-wallet pribadinya hari ini juga. Apa yang paling aman?",
+  "explanation": "Pengembalian lewat bank meninggalkan catatan dan melindungimu dari skema pinjaman atau pencucian dana.",
+  "options": [
+   {
+    "text": "Hubungi bankmu lewat kanal resmi dan ikuti prosedur pengembalian",
+    "isCorrect": true
+   },
+   {
+    "text": "Kirim ke e-wallet yang ia sebut",
+    "feedback": "Dana bisa berasal dari korban lain atau pinjaman atas namamu.",
+    "isCorrect": false
+   },
+   {
+    "text": "Pakai uangnya karena sudah masuk",
+    "feedback": "Dana itu bukan hakmu dan bisa menimbulkan masalah hukum.",
+    "isCorrect": false
+   },
+   {
+    "text": "Berikan OTP agar ia menarik kembali",
+    "feedback": "OTP tidak boleh diberikan.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Lowongan dengan biaya administrasi",
+  "category": "pekerjaan-palsu",
+  "difficulty": "EASY",
+  "description": "Email: \"Selamat, Anda lolos tanpa wawancara. Transfer biaya seragam Rp350.000 hari ini agar posisi tidak dialihkan.\" Apa tanda bahayanya?",
+  "explanation": "Pemberi kerja yang sah tidak memungut biaya dari pelamar.",
+  "options": [
+   {
+    "text": "Lolos tanpa seleksi, diminta membayar, dan diberi batas waktu mendesak",
+    "isCorrect": true
+   },
+   {
+    "text": "Hanya karena dikirim lewat email",
+    "feedback": "Rekrutmen resmi juga memakai email; lihat isinya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Karena menyebut seragam",
+    "feedback": "Seragam bisa wajar; memungut biaya dari pelamar yang tidak.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tidak ada bila logo perusahaan tercantum",
+    "feedback": "Logo mudah disalin.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Undangan wawancara yang wajar",
+  "category": "pekerjaan-palsu",
+  "difficulty": "MEDIUM",
+  "description": "Kamu melamar di situs resmi perusahaan. Dua minggu kemudian email berdomain resmi yang sama mengundang wawancara, tanpa biaya dan boleh dijadwalkan ulang. Bagaimana menilainya?",
+  "explanation": "Tanda yang menenangkan: kamu memang melamar, domainnya cocok, tidak ada biaya, tidak ada desakan. Verifikasi tetap kebiasaan baik.",
+  "options": [
+   {
+    "text": "Cenderung wajar; tetap cocokkan domain email dan jadwal lewat kontak resmi",
+    "isCorrect": true
+   },
+   {
+    "text": "Pasti penipuan karena ada wawancara",
+    "feedback": "Wawancara adalah bagian normal rekrutmen.",
+    "isCorrect": false
+   },
+   {
+    "text": "Balas dengan PIN rekening untuk data gaji",
+    "feedback": "PIN tidak pernah dibutuhkan.",
+    "isCorrect": false
+   },
+   {
+    "text": "Bayar biaya wawancara lebih dulu",
+    "feedback": "Undangan itu tidak meminta biaya, dan kamu tidak perlu menawarkannya.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Tugas berbayar minta top up",
+  "category": "pekerjaan-palsu",
+  "difficulty": "MEDIUM",
+  "description": "Setelah dua tugas kecil dibayar, admin grup berkata: \"Top up Rp2 juta untuk tugas premium, komisi 30%. Kalau berhenti, saldo hangus.\" Apa yang harus kamu lakukan?",
+  "explanation": "Pola bayar kecil lalu minta deposit besar adalah ciri penipuan tugas.",
+  "options": [
+   {
+    "text": "Berhenti, jangan top up, simpan bukti, dan laporkan",
+    "isCorrect": true
+   },
+   {
+    "text": "Top up sekali agar saldo bisa ditarik",
+    "feedback": "Akan muncul syarat top up berikutnya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Ajak teman untuk membagi biaya",
+    "feedback": "Temanmu ikut menjadi korban.",
+    "isCorrect": false
+   },
+   {
+    "text": "Percaya karena dua tugas awal dibayar",
+    "feedback": "Pembayaran kecil di awal adalah umpan.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Dokumen PDF berisi tagihan",
+  "category": "phishing",
+  "difficulty": "MEDIUM",
+  "description": "Email asing melampirkan \"Tagihan.pdf\". Isinya hanya tulisan \"Dokumen terkunci, klik di sini untuk login\" yang menuju alamat tak dikenal. Apa tanda utamanya?",
+  "explanation": "Pelaku menaruh tautan di lampiran agar lolos dari kecurigaan. Jangan login lewat tautan tersebut.",
+  "options": [
+   {
+    "text": "Dokumen dipakai untuk mengarahkan ke halaman login di alamat asing",
+    "isCorrect": true
+   },
+   {
+    "text": "Semua file PDF berbahaya",
+    "feedback": "PDF umum dipakai; yang perlu dinilai pengirim dan isinya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Ukuran file kecil",
+    "feedback": "Ukuran bukan penentu.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tidak ada, karena tautan di dalam PDF selalu aman",
+    "feedback": "Tautan di dalam dokumen sama berisikonya dengan tautan di pesan.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "File Word minta Enable Content",
+  "category": "phishing",
+  "difficulty": "MEDIUM",
+  "description": "Dokumen Word dari pengirim asing menampilkan: \"Konten buram. Tekan Enable Content untuk melihat.\" Apa yang sebaiknya dilakukan?",
+  "explanation": "Enable Content menjalankan macro. Dokumen yang sah tidak memaksa pembaca mengaktifkannya untuk sekadar membaca.",
+  "options": [
+   {
+    "text": "Tutup dokumen tanpa mengaktifkan macro, lalu hapus atau laporkan",
+    "isCorrect": true
+   },
+   {
+    "text": "Tekan Enable Content sekali saja",
+    "feedback": "Satu kali sudah cukup untuk menjalankan program berbahaya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim ke rekan agar ia yang membuka",
+    "feedback": "Itu memindahkan risiko ke orang lain.",
+    "isCorrect": false
+   },
+   {
+    "text": "Matikan antivirus supaya terbuka",
+    "feedback": "Mematikan pengaman memperbesar risiko.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Nama domain yang mirip",
+  "category": "phishing",
+  "difficulty": "HARD",
+  "description": "Mana alamat yang paling mencurigakan untuk bank fiktif yang domain resminya banknusantara.co.id?",
+  "explanation": "Baca domain dari kanan: pada alamat palsu, domain utamanya verifikasi-akun.top. Nama bank di depan hanya hiasan.",
+  "options": [
+   {
+    "text": "banknusantara.co.id.verifikasi-akun.top",
+    "isCorrect": true
+   },
+   {
+    "text": "www.banknusantara.co.id",
+    "feedback": "Ini subdomain dari domain resmi.",
+    "isCorrect": false
+   },
+   {
+    "text": "internet.banknusantara.co.id",
+    "feedback": "Bagian akhir domainnya masih domain resmi.",
+    "isCorrect": false
+   },
+   {
+    "text": "banknusantara.co.id/bantuan",
+    "feedback": "Ini halaman di domain resmi.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Situs bergembok",
+  "category": "phishing",
+  "difficulty": "MEDIUM",
+  "description": "Sebuah situs hadiah memakai HTTPS (ada ikon gembok) tetapi domainnya asing dan meminta PIN. Pernyataan mana yang benar?",
+  "explanation": "Periksa nama domain dan apa yang diminta, jangan hanya gemboknya.",
+  "options": [
+   {
+    "text": "Gembok hanya menandakan koneksi terenkripsi, bukan bahwa pemiliknya jujur",
+    "isCorrect": true
+   },
+   {
+    "text": "Gembok berarti situs sudah diperiksa pemerintah",
+    "feedback": "HTTPS tidak memeriksa kejujuran pemilik situs.",
+    "isCorrect": false
+   },
+   {
+    "text": "Aman memasukkan PIN karena terenkripsi",
+    "feedback": "Data terenkripsi tetap sampai ke penipu.",
+    "isCorrect": false
+   },
+   {
+    "text": "Situs penipuan tidak bisa memakai HTTPS",
+    "feedback": "Sertifikat HTTPS mudah didapat siapa saja.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Petugas minta pasang aplikasi remote",
+  "category": "permintaan-otp",
+  "difficulty": "HARD",
+  "description": "Penelepon mengaku layanan pelanggan meminta kamu memasang aplikasi berbagi layar agar \"refund bisa diproses\". Apa risikonya?",
+  "explanation": "Tutup telepon, jangan pasang apa pun, hubungi layanan pelanggan dari aplikasi resmi.",
+  "options": [
+   {
+    "text": "Pelaku dapat melihat layar, termasuk OTP dan PIN, atau mengendalikan ponsel",
+    "isCorrect": true
+   },
+   {
+    "text": "Hanya memperlambat ponsel",
+    "feedback": "Risikonya jauh lebih besar.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tidak ada selama tidak menyebut PIN",
+    "feedback": "Layar yang dibagikan memperlihatkan apa yang kamu ketik dan terima.",
+    "isCorrect": false
+   },
+   {
+    "text": "Refund memang selalu memerlukan berbagi layar",
+    "feedback": "Refund resmi diproses lewat sistem, bukan kendali ponsel.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Bantuan sosial lewat tautan",
+  "category": "hadiah-undian",
+  "difficulty": "EASY",
+  "description": "Pesan grup: \"Bansos Rp600 ribu! Isi NIK dan nomor rekening di tautan ini, lalu sebarkan ke 5 grup.\" Apa yang tepat?",
+  "explanation": "Syarat menyebarkan pesan dan permintaan data pribadi lewat tautan tidak dikenal adalah tanda bahaya.",
+  "options": [
+   {
+    "text": "Jangan isi atau sebarkan; cek informasi bantuan lewat kanal resmi pemerintah",
+    "isCorrect": true
+   },
+   {
+    "text": "Isi saja karena gratis",
+    "feedback": "Data NIK dan rekeningmu yang menjadi bayarannya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Sebarkan dulu, isi belakangan",
+    "feedback": "Menyebarkan memperluas jumlah korban.",
+    "isCorrect": false
+   },
+   {
+    "text": "Isi data palsu lalu sebarkan",
+    "feedback": "Orang lain tetap bisa tertipu.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Pajak hadiah",
+  "category": "hadiah-undian",
+  "difficulty": "EASY",
+  "description": "\"Anda menang motor. Transfer pajak hadiah Rp1,5 juta lebih dulu.\" Kamu tidak pernah ikut undian. Apa kesimpulanmu?",
+  "explanation": "Jangan transfer. Abaikan dan laporkan.",
+  "options": [
+   {
+    "text": "Penipuan: hadiah dari undian yang tidak diikuti dan meminta biaya di muka",
+    "isCorrect": true
+   },
+   {
+    "text": "Wajar karena hadiah memang kena pajak",
+    "feedback": "Pelaku memakai istilah pajak agar terdengar resmi.",
+    "isCorrect": false
+   },
+   {
+    "text": "Aman bila nominal pajaknya kecil",
+    "feedback": "Besar kecil biaya tidak mengubah modusnya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Aman bila ada surat berstempel",
+    "feedback": "Stempel dan surat mudah dipalsukan.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Promo resmi di aplikasi",
+  "category": "hadiah-undian",
+  "difficulty": "MEDIUM",
+  "description": "Di dalam aplikasi resmi toko langgananmu muncul voucher diskon 10% yang otomatis terpakai saat checkout, tanpa meminta data atau transfer. Bagaimana menilainya?",
+  "explanation": "Belajar mengenali scam juga berarti tidak menganggap semua pesan sebagai ancaman: nilai sumber, permintaan, dan desakannya.",
+  "options": [
+   {
+    "text": "Promo yang wajar karena berada di aplikasi resmi dan tidak meminta apa pun tambahan",
+    "isCorrect": true
+   },
+   {
+    "text": "Pasti scam karena ada kata voucher",
+    "feedback": "Satu kata tidak cukup; lihat sumber dan permintaannya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim OTP agar voucher aktif",
+    "feedback": "Voucher yang sah tidak memerlukan OTP dikirim ke orang.",
+    "isCorrect": false
+   },
+   {
+    "text": "Transfer uang ke admin untuk mengklaim",
+    "feedback": "Tidak ada permintaan seperti itu, dan memang tidak perlu.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Investasi titip dana",
+  "category": "investasi",
+  "difficulty": "EASY",
+  "description": "\"Titip dana Rp1 juta, 7 hari jadi Rp3 juta, dijamin tanpa risiko.\" Tanda bahaya mana yang paling utama?",
+  "explanation": "Investasi sah selalu punya risiko. Periksa izin di OJK atau Bappebti.",
+  "options": [
+   {
+    "text": "Janji untung sangat besar, pasti, dan tanpa risiko",
+    "isCorrect": true
+   },
+   {
+    "text": "Jangka waktunya disebutkan",
+    "feedback": "Menyebut jangka waktu itu biasa.",
+    "isCorrect": false
+   },
+   {
+    "text": "Nominal awalnya terjangkau",
+    "feedback": "Nominal kecil dipakai untuk memancing, tetapi masalah utamanya janjinya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Ditawarkan dalam bahasa santai",
+    "feedback": "Gaya bahasa bukan ukuran utama.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Grup saham dengan testimoni",
+  "category": "investasi",
+  "difficulty": "MEDIUM",
+  "description": "Kamu dimasukkan ke grup \"sinyal saham\" penuh testimoni untung. Admin meminta transfer ke rekening pribadi agar dikelola. Apa yang tepat?",
+  "explanation": "Dana kelolaan ke rekening pribadi dan bukti berupa testimoni adalah tanda investasi bodong.",
+  "options": [
+   {
+    "text": "Keluar dari grup, jangan transfer, dan cek izin pihaknya di OJK",
+    "isCorrect": true
+   },
+   {
+    "text": "Ikut karena banyak testimoni",
+    "feedback": "Testimoni bisa dibuat akun palsu.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tunggu sampai testimoni bertambah",
+    "feedback": "Jumlah testimoni bukan bukti legalitas.",
+    "isCorrect": false
+   },
+   {
+    "text": "Transfer kecil untuk menguji",
+    "feedback": "Penipu sering membayar kecil di awal agar kamu menambah dana.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Tarik dana harus bayar dulu",
+  "category": "investasi",
+  "difficulty": "HARD",
+  "description": "Saldo \"untung\" di aplikasi investasi tidak bisa ditarik sebelum kamu membayar \"biaya verifikasi\" 20%. Apa langkah terbaik?",
+  "explanation": "Angka di layar bisa diatur pelaku. Permintaan biaya untuk menarik dana adalah tanda kuat penipuan.",
+  "options": [
+   {
+    "text": "Jangan bayar lagi; kumpulkan bukti, hubungi bank, dan laporkan",
+    "isCorrect": true
+   },
+   {
+    "text": "Bayar agar modal kembali",
+    "feedback": "Biasanya akan muncul biaya berikutnya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Pinjam uang untuk membayar",
+    "feedback": "Kerugian dan utang bertambah.",
+    "isCorrect": false
+   },
+   {
+    "text": "Ajak orang lain bergabung agar saldo cair",
+    "feedback": "Itu menyeret korban baru.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Telepon mengaku polisi",
+  "category": "lainnya",
+  "difficulty": "HARD",
+  "description": "Penelepon mengaku aparat: namamu terlibat kasus, jangan beri tahu siapa pun, pindahkan uang ke \"rekening aman\". Apa yang harus dilakukan?",
+  "explanation": "Ancaman, kerahasiaan, dan pemindahan dana adalah pola penyamaran aparat.",
+  "options": [
+   {
+    "text": "Tutup telepon, ceritakan ke orang tepercaya, dan verifikasi lewat kantor resmi",
+    "isCorrect": true
+   },
+   {
+    "text": "Pindahkan uang agar terbukti tidak bersalah",
+    "feedback": "Tidak ada rekening aman milik penelepon.",
+    "isCorrect": false
+   },
+   {
+    "text": "Rahasiakan seperti yang diminta",
+    "feedback": "Permintaan rahasia mencegahmu mendapat bantuan.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim foto KTP agar kasus dicek",
+    "feedback": "Data itu dapat disalahgunakan.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Suara mirip keluarga",
+  "category": "penyamaran",
+  "difficulty": "HARD",
+  "description": "Telepon dari nomor asing terdengar mirip adikmu, panik meminta uang untuk rumah sakit. Apa cara verifikasi terbaik?",
+  "explanation": "Verifikasi selalu lewat jalur lain yang sudah kamu percaya. Kata sandi keluarga juga membantu.",
+  "options": [
+   {
+    "text": "Tutup, lalu hubungi nomor adik yang tersimpan atau anggota keluarga lain",
+    "isCorrect": true
+   },
+   {
+    "text": "Percaya karena suaranya mirip",
+    "feedback": "Suara dapat ditiru, termasuk dengan teknologi AI.",
+    "isCorrect": false
+   },
+   {
+    "text": "Tanya \"ini benar kamu?\" di panggilan yang sama",
+    "feedback": "Pelaku akan menjawab ya.",
+    "isCorrect": false
+   },
+   {
+    "text": "Kirim sedikit dulu sambil mencari tahu",
+    "feedback": "Uang terkirim sulit kembali.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Asmara daring minta dana",
+  "category": "lainnya",
+  "difficulty": "MEDIUM",
+  "description": "Kenalan daring yang belum pernah kamu temui mengaku mengirim hadiah mahal, lalu \"petugas bea cukai\" meminta kamu membayar biaya pelepasan ke rekening pribadi. Apa penilaianmu?",
+  "explanation": "Jangan bayar. Instansi resmi tidak meminta pembayaran ke rekening pribadi.",
+  "options": [
+   {
+    "text": "Penipuan berkedok hubungan: biaya pelepasan ke rekening pribadi",
+    "isCorrect": true
+   },
+   {
+    "text": "Bayar karena hadiahnya lebih mahal",
+    "feedback": "Hadiah itu kemungkinan tidak ada.",
+    "isCorrect": false
+   },
+   {
+    "text": "Aman karena sudah lama mengobrol",
+    "feedback": "Pelaku sengaja membangun kedekatan lama.",
+    "isCorrect": false
+   },
+   {
+    "text": "Bayar bila ada foto paket",
+    "feedback": "Foto paket mudah dibuat.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Jasa pemulihan uang",
+  "category": "lainnya",
+  "difficulty": "HARD",
+  "description": "Setelah tertipu, akun lain menawarkan \"hacker\" yang menjamin uangmu kembali dengan biaya di muka. Apa yang sebaiknya kamu lakukan?",
+  "explanation": "Korban penipuan sering ditarget ulang dengan tawaran pemulihan dana.",
+  "options": [
+   {
+    "text": "Tolak; laporkan lewat bank dan kanal resmi",
+    "isCorrect": true
+   },
+   {
+    "text": "Bayar karena ada jaminan",
+    "feedback": "Jaminan itu bagian dari penipuan lanjutan.",
+    "isCorrect": false
+   },
+   {
+    "text": "Beri akses akun bank agar dilacak",
+    "feedback": "Akses itu bisa menguras sisa saldo.",
+    "isCorrect": false
+   },
+   {
+    "text": "Bayar setengah dulu",
+    "feedback": "Uangnya tetap hilang.",
+    "isCorrect": false
+   }
+  ]
+ },
+ {
+  "title": "Temukan pola umum",
+  "category": "lainnya",
+  "difficulty": "EASY",
+  "description": "Manakah pesan yang paling kuat menunjukkan perilaku scam?",
+  "explanation": "Gabungan ancaman, desakan, dan permintaan kode rahasia adalah ciri paling jelas.",
+  "options": [
+   {
+    "text": "\"Akun diblokir 1 jam lagi! Kirim kode OTP sekarang.\"",
+    "isCorrect": true
+   },
+   {
+    "text": "\"Rapat dipindah ke jam 10, ruang 3.\"",
+    "feedback": "Informasi biasa tanpa permintaan sensitif.",
+    "isCorrect": false
+   },
+   {
+    "text": "\"Struk belanja Anda tersedia di aplikasi.\"",
+    "feedback": "Tidak meminta data, uang, atau tautan asing.",
+    "isCorrect": false
+   },
+   {
+    "text": "\"Terima kasih, pesanan sudah kami terima.\"",
+    "feedback": "Konfirmasi biasa.",
+    "isCorrect": false
+   }
+  ]
+ }
+]

@@ -1,0 +1,1827 @@
+openapi: 3.0.3
+info:
+  title: TrustGuard API
+  version: 1.0.0
+  description: Semua balasan memakai amplop {success,data} atau {success,error}. Permintaan non-GET dari browser harus ber-Origin
+    sama dengan FRONTEND_ORIGIN.
+servers:
+- url: /api/v1
+security:
+- session: []
+paths:
+  /register:
+    post:
+      summary: Daftar akun (5/jam per IP)
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Register'
+      description: 'Role: public'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security: []
+  /auth/login:
+    post:
+      summary: Login, memasang cookie sesi
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Login'
+      description: 'Role: public'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security: []
+  /auth/logout:
+    post:
+      summary: Logout
+      parameters: []
+      description: 'Role: public'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+      security: []
+  /auth/me:
+    get:
+      summary: Pengguna saat ini
+      parameters: []
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /dashboard/overview:
+    get:
+      summary: Ringkasan dashboard
+      parameters: []
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /dashboard/activity:
+    get:
+      summary: Aktivitas harian
+      parameters:
+      - name: days
+        in: query
+        schema: &id001
+          type: string
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /scan/analyze:
+    post:
+      summary: Analisis teks tanpa menyimpan
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Text'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /scan:
+    post:
+      summary: Analisis ulang dan simpan hasil
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/SaveScan'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /scan/file:
+    post:
+      summary: Nilai isi file yang diekstrak browser
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/FileContent'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /scan/history:
+    get:
+      summary: Riwayat milik sendiri
+      parameters:
+      - name: q
+        in: query
+        schema: *id001
+      - name: risk
+        in: query
+        schema: *id001
+      - name: from
+        in: query
+        schema: *id001
+      - name: to
+        in: query
+        schema: *id001
+      - name: sort
+        in: query
+        schema: *id001
+      - name: page
+        in: query
+        schema: *id001
+      - name: pageSize
+        in: query
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /scan/history/{id}:
+    get:
+      summary: Detail riwayat milik sendiri
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    delete:
+      summary: Hapus riwayat milik sendiri
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /url-check:
+    post:
+      summary: Analisis URL (30/menit)
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/URL'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /categories:
+    get:
+      summary: Kategori aktif
+      parameters: []
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /challenges:
+    get:
+      summary: Skenario tanpa kunci jawaban
+      parameters:
+      - name: category
+        in: query
+        schema: *id001
+      - name: difficulty
+        in: query
+        schema: *id001
+      - name: random
+        in: query
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /challenges/attempts:
+    get:
+      summary: Riwayat jawaban
+      parameters:
+      - name: page
+        in: query
+        schema: *id001
+      - name: pageSize
+        in: query
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Kirim jawaban
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Answer'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /reports:
+    get:
+      summary: Laporan milik sendiri
+      parameters:
+      - name: q
+        in: query
+        schema: *id001
+      - name: status
+        in: query
+        schema: *id001
+      - name: category
+        in: query
+        schema: *id001
+      - name: page
+        in: query
+        schema: *id001
+      - name: pageSize
+        in: query
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Kirim laporan
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          multipart/form-data:
+            schema:
+              $ref: '#/components/schemas/Report'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /reports/{id}:
+    get:
+      summary: Detail laporan milik sendiri
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /reports/{id}/evidence:
+    get:
+      summary: Unduh bukti (pemilik atau admin)
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: File
+          content:
+            application/octet-stream:
+              schema:
+                type: string
+                format: binary
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /profile:
+    get:
+      summary: Profil
+      parameters: []
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    patch:
+      summary: Ubah profil
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Profile'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /profile/password:
+    post:
+      summary: Ganti password
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Password'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /achievements:
+    get:
+      summary: XP dan badge
+      parameters: []
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /safety-guides/progress:
+    get:
+      summary: Progres panduan
+      parameters: []
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    put:
+      summary: Centang butir panduan
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Guide'
+      description: 'Role: USER, ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/overview:
+    get:
+      summary: Statistik global
+      parameters: []
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/users:
+    get:
+      summary: Daftar pengguna
+      parameters:
+      - name: q
+        in: query
+        schema: *id001
+      - name: role
+        in: query
+        schema: *id001
+      - name: status
+        in: query
+        schema: *id001
+      - name: page
+        in: query
+        schema: *id001
+      - name: pageSize
+        in: query
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/users/{id}:
+    get:
+      summary: Detail pengguna
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    patch:
+      summary: Ubah role/status
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/UserAccess'
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/reports:
+    get:
+      summary: Semua laporan
+      parameters:
+      - name: q
+        in: query
+        schema: *id001
+      - name: status
+        in: query
+        schema: *id001
+      - name: category
+        in: query
+        schema: *id001
+      - name: page
+        in: query
+        schema: *id001
+      - name: pageSize
+        in: query
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/reports/{id}:
+    get:
+      summary: Detail laporan
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    patch:
+      summary: Tinjau laporan
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Review'
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/rules:
+    get:
+      summary: Aturan deteksi
+      parameters:
+      - name: q
+        in: query
+        schema: *id001
+      - name: category
+        in: query
+        schema: *id001
+      - name: active
+        in: query
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Tambah aturan
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Rule'
+      description: 'Role: ADMIN'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/rules/{id}:
+    patch:
+      summary: Ubah atau aktif/nonaktifkan
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              oneOf:
+              - $ref: '#/components/schemas/Rule'
+              - $ref: '#/components/schemas/Toggle'
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    delete:
+      summary: Hapus aturan
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/categories:
+    get:
+      summary: Kategori
+      parameters: []
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Tambah kategori
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Category'
+      description: 'Role: ADMIN'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/categories/{id}:
+    patch:
+      summary: Ubah atau aktif/nonaktifkan
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              oneOf:
+              - $ref: '#/components/schemas/Category'
+              - $ref: '#/components/schemas/Toggle'
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    delete:
+      summary: Hapus kategori yang tidak dipakai
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/challenges:
+    get:
+      summary: Skenario
+      parameters: []
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    post:
+      summary: Tambah skenario
+      parameters: []
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Scenario'
+      description: 'Role: ADMIN'
+      responses:
+        '201':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/challenges/{id}:
+    put:
+      summary: Ubah skenario
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      requestBody:
+        required: true
+        content:
+          application/json:
+            schema:
+              $ref: '#/components/schemas/Scenario'
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+    delete:
+      summary: Hapus skenario
+      parameters:
+      - name: id
+        in: path
+        required: true
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+  /admin/logs:
+    get:
+      summary: Log tindakan admin
+      parameters:
+      - name: q
+        in: query
+        schema: *id001
+      - name: action
+        in: query
+        schema: *id001
+      - name: page
+        in: query
+        schema: *id001
+      - name: pageSize
+        in: query
+        schema: *id001
+      description: 'Role: ADMIN'
+      responses:
+        '200':
+          description: Berhasil
+          content:
+            application/json:
+              schema:
+                type: object
+                properties:
+                  success:
+                    type: boolean
+                    enum:
+                    - true
+                  data: {}
+                required:
+                - success
+                - data
+        default:
+          description: Gagal (401, 403, 404, 409, 413, 422, 429, 500)
+          content:
+            application/json:
+              schema:
+                $ref: '#/components/schemas/Error'
+components:
+  securitySchemes:
+    session:
+      type: apiKey
+      in: cookie
+      name: tg_session
+  schemas:
+    Error:
+      type: object
+      properties:
+        success:
+          type: boolean
+          enum:
+          - false
+        error:
+          type: object
+          properties:
+            code: *id001
+            message: *id001
+            details:
+              type: object
+              properties:
+                fieldErrors:
+                  type: object
+                formErrors:
+                  type: array
+                  items: *id001
+              required:
+              - fieldErrors
+              - formErrors
+          required:
+          - code
+          - message
+      required:
+      - success
+      - error
+    Register:
+      type: object
+      properties:
+        name: *id001
+        email: *id001
+        password: *id001
+        confirmPassword: *id001
+      required:
+      - name
+      - email
+      - password
+      - confirmPassword
+    Login:
+      type: object
+      properties:
+        email: *id001
+        password: *id001
+      required:
+      - email
+      - password
+    Text:
+      type: object
+      properties:
+        text:
+          type: string
+          maxLength: 5000
+      required:
+      - text
+    SaveScan:
+      type: object
+      properties:
+        title:
+          type: string
+          maxLength: 120
+        text:
+          type: string
+          maxLength: 5000
+        saveRawText: &id002
+          type: boolean
+      required:
+      - text
+    FileContent:
+      type: object
+      properties:
+        text:
+          type: string
+          maxLength: 100000
+        links:
+          type: array
+          items:
+            type: object
+            properties:
+              url: *id001
+              label: *id001
+            required:
+            - url
+        findings:
+          type: array
+          items:
+            type: object
+            properties:
+              id: *id001
+              name: *id001
+              severity: *id001
+              weight:
+                type: integer
+              explanation: *id001
+            required:
+            - id
+            - name
+            - severity
+            - weight
+            - explanation
+        complete: *id002
+      required:
+      - text
+      - links
+      - findings
+      - complete
+    URL:
+      type: object
+      properties:
+        url:
+          type: string
+          maxLength: 2048
+      required:
+      - url
+    Answer:
+      type: object
+      properties:
+        scenarioId: *id001
+        optionId: *id001
+      required:
+      - scenarioId
+      - optionId
+    Report:
+      type: object
+      properties:
+        categoryId: *id001
+        title: *id001
+        description: *id001
+        incidentDate:
+          type: string
+          format: date
+        evidence:
+          type: string
+          format: binary
+          description: PNG/JPG/PDF, maks 3 MB
+      required:
+      - categoryId
+      - title
+      - description
+      - incidentDate
+    Profile:
+      type: object
+      properties:
+        name: *id001
+        autoSaveScans: *id002
+      required: []
+    Password:
+      type: object
+      properties:
+        currentPassword: *id001
+        newPassword: *id001
+        confirmPassword: *id001
+      required:
+      - currentPassword
+      - newPassword
+      - confirmPassword
+    Guide:
+      type: object
+      properties:
+        guideId: *id001
+        itemId: *id001
+        checked: *id002
+      required:
+      - guideId
+      - itemId
+      - checked
+    UserAccess:
+      type: object
+      properties:
+        role:
+          type: string
+          enum:
+          - USER
+          - ADMIN
+        status:
+          type: string
+          enum:
+          - ACTIVE
+          - SUSPENDED
+      required: []
+    Review:
+      type: object
+      properties:
+        status:
+          type: string
+          enum:
+          - PENDING
+          - UNDER_REVIEW
+          - VERIFIED
+          - REJECTED
+          - CLOSED
+        adminNote:
+          type: string
+          maxLength: 2000
+      required:
+      - status
+    Rule:
+      type: object
+      properties:
+        name: *id001
+        category: *id001
+        type:
+          type: string
+          enum:
+          - KEYWORD
+          - REGEX
+        pattern: *id001
+        severity:
+          type: string
+          enum:
+          - LOW
+          - MEDIUM
+          - HIGH
+        weight:
+          type: integer
+          minimum: 1
+          maximum: 40
+        explanation: *id001
+        isActive: *id002
+      required:
+      - name
+      - category
+      - type
+      - pattern
+      - severity
+      - weight
+      - explanation
+    Category:
+      type: object
+      properties:
+        name: *id001
+        description: *id001
+        isActive: *id002
+      required:
+      - name
+    Toggle:
+      type: object
+      properties:
+        isActive: *id002
+      required:
+      - isActive
+    Scenario:
+      type: object
+      properties:
+        title: *id001
+        description: *id001
+        categoryId: *id001
+        difficulty:
+          type: string
+          enum:
+          - EASY
+          - MEDIUM
+          - HARD
+        explanation: *id001
+        isActive: *id002
+        options:
+          type: array
+          minItems: 2
+          maxItems: 6
+          items:
+            type: object
+            properties:
+              id: *id001
+              text: *id001
+              isCorrect: *id002
+              feedback: *id001
+            required:
+            - text
+            - isCorrect
+      required:
+      - title
+      - description
+      - categoryId
+      - difficulty
+      - explanation
+      - options

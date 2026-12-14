@@ -1,0 +1,203 @@
+version: "2"
+linters:
+  default: standard
+  enable:
+    - depguard
+  settings:
+    errcheck:
+      exclude-functions:
+        - (io.Closer).Close
+    depguard:
+      rules:
+        accounts:
+          files: ["**/internal/concepts/accounts/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        audit:
+          files: ["**/internal/concepts/audit/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        categories:
+          files: ["**/internal/concepts/categories/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        guides:
+          files: ["**/internal/concepts/guides/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        practice:
+          files: ["**/internal/concepts/practice/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        reporting:
+          files: ["**/internal/concepts/reporting/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        rewards:
+          files: ["**/internal/concepts/rewards/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/scanning
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations
+        scanning:
+          files: ["**/internal/concepts/scanning/**"]
+          list-mode: lax
+          deny:
+            - pkg: trustguard/backend/internal/concepts/accounts
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/audit
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/categories
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/guides
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/practice
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/reporting
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/concepts/rewards
+              desc: concept tidak boleh meng-import concept lain
+            - pkg: trustguard/backend/internal/syncs
+              desc: concept tidak boleh meng-import syncs
+            - pkg: trustguard/backend/internal/api
+              desc: concept tidak boleh meng-import api
+            - pkg: trustguard/backend/internal/integrations
+              desc: concept tidak boleh meng-import integrations

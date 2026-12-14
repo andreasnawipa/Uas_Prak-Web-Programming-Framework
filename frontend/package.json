@@ -1,0 +1,52 @@
+{
+  "name": "trustguard",
+  "version": "1.0.0",
+  "private": true,
+  "description": "TRUSTGUARD (Think Before You Trust) - platform edukasi dan deteksi penipuan digital",
+  "scripts": {
+    "predev": "node scripts/setup-ocr.mjs",
+    "dev": "next dev",
+    "prebuild": "node scripts/setup-ocr.mjs",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "typecheck": "tsc --noEmit",
+    "test": "tsx --test tests/*.test.ts",
+    "setup:ocr": "node scripts/setup-ocr.mjs",
+    "postinstall": "node scripts/setup-ocr.mjs",
+    "test:e2e": "playwright test"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "@tesseract.js-data/ind": "^1.0.0",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.469.0",
+    "next": "^15.5.29",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "recharts": "^2.15.0",
+    "tailwind-merge": "^2.6.0",
+    "tesseract.js": "^5.1.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.63.0",
+    "@types/node": "^22.10.5",
+    "@types/react": "^19.0.2",
+    "@types/react-dom": "^19.0.2",
+    "autoprefixer": "^10.4.20",
+    "eslint": "^8.57.1",
+    "eslint-config-next": "^15.5.29",
+    "postcss": "^8.5.35",
+    "tailwindcss": "^3.4.17",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "overrides": {
+    "react-is": "^19.0.0",
+    "postcss": "$postcss"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  }
+}

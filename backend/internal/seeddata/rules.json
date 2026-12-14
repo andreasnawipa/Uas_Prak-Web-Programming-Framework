@@ -1,0 +1,272 @@
+[
+ {
+  "name": "Tekanan waktu mendesak",
+  "category": "URGENCY",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 10,
+  "pattern": "sekarang juga\nhari ini juga\ndalam 24 jam\nbatas waktu\nkesempatan terakhir\nwaktu terbatas\njangan sampai terlambat\nburuan\nsegera klaim\nsegera konfirmasi",
+  "explanation": "Pelaku memakai tekanan waktu agar korban bertindak sebelum sempat berpikir atau memeriksa."
+ },
+ {
+  "name": "Ancaman pemblokiran atau sanksi",
+  "category": "URGENCY",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 16,
+  "pattern": "akan diblokir\nakan dibekukan\nditutup permanen\nakan dinonaktifkan\ntindakan hukum\ndilaporkan ke polisi\nakan dikenakan denda\nakun anda bermasalah",
+  "explanation": "Ancaman kehilangan akun atau sanksi hukum adalah cara umum membuat korban panik."
+ },
+ {
+  "name": "Permintaan merahasiakan",
+  "category": "URGENCY",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 18,
+  "pattern": "jangan beri tahu siapa\njangan bilang siapa\nrahasiakan ini\njangan hubungi bank\njangan bilang keluarga\njangan diberitahukan",
+  "explanation": "Meminta kamu merahasiakan sesuatu mencegah korban memeriksa ke orang lain yang bisa menyadarkan."
+ },
+ {
+  "name": "Permintaan transfer dana",
+  "category": "FINANCIAL_REQUEST",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 20,
+  "pattern": "transfer ke rekening\ntolong transfer\nkirim uang\nkirim dana\ntransfer dulu\ntop up dulu\ntolong isikan saldo\nkirimkan pulsa",
+  "explanation": "Permintaan uang lewat pesan, terutama dari pihak yang belum terverifikasi, adalah inti banyak penipuan."
+ },
+ {
+  "name": "Biaya di muka",
+  "category": "FINANCIAL_REQUEST",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 22,
+  "pattern": "biaya admin\nbiaya administrasi\nbiaya pencairan\npajak hadiah\nbiaya aktivasi\nuang jaminan\ndeposit awal\ndana pembuka blokir\nbiaya asuransi pengiriman",
+  "explanation": "Pihak resmi hampir tidak pernah meminta biaya di muka untuk mencairkan hadiah, pinjaman, atau gaji."
+ },
+ {
+  "name": "Nomor rekening atau e-wallet disertakan",
+  "category": "FINANCIAL_REQUEST",
+  "type": "REGEX",
+  "severity": "MEDIUM",
+  "weight": 12,
+  "pattern": "\\b(?:rek(?:ening)?|no\\.?\\s*rek|dana|ovo|gopay|shopeepay)\\b[^\\n]{0,20}\\d{8,16}",
+  "explanation": "Pesan yang langsung memberi nomor rekening atau e-wallet tujuan perlu dicurigai."
+ },
+ {
+  "name": "Janji untung pasti",
+  "category": "FINANCIAL_REQUEST",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 20,
+  "pattern": "profit pasti\nuntung pasti\nkeuntungan harian\nbalik modal cepat\ntanpa risiko\njaminan untung\npassive income instan\nreturn 100%",
+  "explanation": "Keuntungan pasti dan bebas risiko tidak ada dalam investasi yang sah."
+ },
+ {
+  "name": "Skema trading atau robot profit",
+  "category": "FINANCIAL_REQUEST",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 18,
+  "pattern": "robot trading\nauto profit\nsignal trading\nbonus deposit\nmember vip investasi\najak teman dapat bonus",
+  "explanation": "Robot profit otomatis dan bonus rekrutmen sering menjadi ciri investasi bodong."
+ },
+ {
+  "name": "Ajakan bayar di luar platform",
+  "category": "FINANCIAL_REQUEST",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 16,
+  "pattern": "bayar di luar aplikasi\ntransaksi di luar\npindah ke whatsapp\ntanpa rekber\ntidak pakai rekber\ntransfer langsung saja",
+  "explanation": "Memindahkan transaksi keluar dari platform menghilangkan perlindungan pembeli dan penjual."
+ },
+ {
+  "name": "Permintaan password atau PIN",
+  "category": "CREDENTIAL_THEFT",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 24,
+  "pattern": "kirim password\nberikan password\nmasukkan pin\nkata sandi anda\npin atm\npin anda\nkode cvv\nsebutkan password",
+  "explanation": "Tidak ada pihak resmi yang meminta password atau PIN lewat pesan."
+ },
+ {
+  "name": "Permintaan verifikasi data pribadi",
+  "category": "CREDENTIAL_THEFT",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 14,
+  "pattern": "verifikasi data\nperbarui data\nupdate data akun\nkonfirmasi data diri\nfoto ktp\nselfie dengan ktp\nnama ibu kandung",
+  "explanation": "Data pribadi dan foto KTP dipakai untuk mengambil alih akun atau mengajukan pinjaman atas namamu."
+ },
+ {
+  "name": "Ajakan login lewat tautan",
+  "category": "CREDENTIAL_THEFT",
+  "type": "REGEX",
+  "severity": "MEDIUM",
+  "weight": 14,
+  "pattern": "(login|masuk|verifikasi|konfirmasi|update|perbarui)[^\\n]{0,40}https?://",
+  "explanation": "Halaman login yang dibuka dari tautan pesan bisa berupa halaman palsu pencuri akun."
+ },
+ {
+  "name": "Permintaan kode OTP",
+  "category": "OTP_REQUEST",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 28,
+  "pattern": "kode otp\nminta otp\nkirim otp\nberikan otp\nsebutkan otp\nkode verifikasi anda\nkode 6 digit\nkode sms",
+  "explanation": "OTP adalah kunci akunmu. Pihak resmi tidak pernah memintanya lewat chat atau telepon."
+ },
+ {
+  "name": "Ajakan membagikan kode",
+  "category": "OTP_REQUEST",
+  "type": "REGEX",
+  "severity": "HIGH",
+  "weight": 20,
+  "pattern": "(kirim|berikan|sebutkan|bagikan|forward)\\w*[^\\n]{0,25}\\b(otp|kode)\\b",
+  "explanation": "Kalimat yang menyuruh kamu mengirim atau menyebutkan kode adalah tanda bahaya."
+ },
+ {
+  "name": "Tautan pemendek URL",
+  "category": "SUSPICIOUS_LINK",
+  "type": "REGEX",
+  "severity": "MEDIUM",
+  "weight": 14,
+  "pattern": "https?://(?:www\\.)?(?:bit\\.ly|tinyurl\\.com|t\\.co|goo\\.gl|ow\\.ly|is\\.gd|cutt\\.ly|rebrand\\.ly|s\\.id|shorturl\\.at|rb\\.gy|tiny\\.cc)/\\S+",
+  "explanation": "Pemendek URL menyembunyikan tujuan asli tautan."
+ },
+ {
+  "name": "File aplikasi APK",
+  "category": "SUSPICIOUS_LINK",
+  "type": "REGEX",
+  "severity": "HIGH",
+  "weight": 26,
+  "pattern": "(\\.apk\\b|\\b(?:file|aplikasi)\\s+apk\\b)",
+  "explanation": "APK dari luar toko resmi dapat memasang malware pencuri data atau pembobol rekening."
+ },
+ {
+  "name": "Alamat IP sebagai tautan",
+  "category": "SUSPICIOUS_LINK",
+  "type": "REGEX",
+  "severity": "HIGH",
+  "weight": 20,
+  "pattern": "https?://\\d{1,3}(?:\\.\\d{1,3}){3}",
+  "explanation": "Layanan resmi umumnya memakai nama domain, bukan alamat IP."
+ },
+ {
+  "name": "Domain berakhiran berisiko",
+  "category": "SUSPICIOUS_LINK",
+  "type": "REGEX",
+  "severity": "MEDIUM",
+  "weight": 12,
+  "pattern": "https?://[^\\s/]+\\.(?:xyz|top|click|icu|tk|gq|cf|ml|ga|work|support|cam|rest)\\b",
+  "explanation": "Akhiran domain ini sering dipakai situs sekali pakai untuk penipuan."
+ },
+ {
+  "name": "Ajakan klik tautan",
+  "category": "SUSPICIOUS_LINK",
+  "type": "KEYWORD",
+  "severity": "LOW",
+  "weight": 6,
+  "pattern": "klik tautan\nklik link\nklik di sini\nbuka tautan berikut\nbuka link berikut",
+  "explanation": "Ajakan mengklik tautan perlu diperiksa dulu tujuannya sebelum dibuka."
+ },
+ {
+  "name": "Mengaku pihak resmi",
+  "category": "IMPERSONATION",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 14,
+  "pattern": "kami dari bank\npetugas bank\ncustomer service\ncall center\ntim keamanan\npihak kepolisian\npetugas bea cukai\nadmin resmi\npetugas ojk",
+  "explanation": "Pelaku sering menyamar sebagai bank, aparat, atau layanan pelanggan agar dipercaya."
+ },
+ {
+  "name": "Penyamaran kerabat",
+  "category": "IMPERSONATION",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 18,
+  "pattern": "nomor baru saya\nnomor lama saya\nganti nomor\nhp saya hilang\nhp saya rusak\nsimpan nomor baru\nini nomor baru",
+  "explanation": "Pola \"nomor baru\" lalu meminta bantuan uang adalah modus penyamaran keluarga atau teman."
+ },
+ {
+  "name": "Mengatasnamakan platform",
+  "category": "IMPERSONATION",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 12,
+  "pattern": "akun anda dilaporkan\npelanggaran kebijakan\ncentang biru\nverifikasi akun bisnis\nhak cipta akun anda",
+  "explanation": "Pesan yang mengaku dari media sosial atau marketplace biasanya datang lewat aplikasi, bukan chat pribadi."
+ },
+ {
+  "name": "Paket atau kurir palsu",
+  "category": "IMPERSONATION",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 14,
+  "pattern": "paket anda tertahan\nalamat tidak lengkap\ncek status paket\nbiaya pengiriman ulang\npaket anda gagal dikirim",
+  "explanation": "Notifikasi paket palsu dipakai untuk mengarahkan ke halaman pembayaran atau pencurian data."
+ },
+ {
+  "name": "Klaim hadiah atau undian",
+  "category": "PRIZE_GIVEAWAY",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 22,
+  "pattern": "selamat anda menang\nanda terpilih\npemenang undian\nhadiah utama\nklaim hadiah\nundian berhadiah\nanda mendapatkan hadiah",
+  "explanation": "Kamu tidak mungkin menang undian yang tidak pernah kamu ikuti."
+ },
+ {
+  "name": "Bantuan atau saldo gratis",
+  "category": "PRIZE_GIVEAWAY",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 16,
+  "pattern": "bansos\nbantuan pemerintah\nsaldo gratis\npulsa gratis\nkuota gratis\nvoucher gratis\ncashback hingga",
+  "explanation": "Penipu memakai iming-iming bantuan atau saldo gratis untuk mengumpulkan data dan uang."
+ },
+ {
+  "name": "Syarat sebar ke grup",
+  "category": "PRIZE_GIVEAWAY",
+  "type": "KEYWORD",
+  "severity": "LOW",
+  "weight": 8,
+  "pattern": "share ke grup\nsebarkan ke 10\nbagikan ke 5 grup\nforward ke teman",
+  "explanation": "Syarat menyebarkan pesan ke banyak orang dipakai agar modus menyebar luas."
+ },
+ {
+  "name": "Tawaran kerja tidak wajar",
+  "category": "SUSPICIOUS_EMPLOYMENT",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 20,
+  "pattern": "gaji harian\ntanpa pengalaman\ntanpa interview\ntanpa wawancara\nkerja santai\ngaji jutaan\nhanya modal hp\nlowongan tanpa syarat",
+  "explanation": "Gaji besar tanpa kualifikasi dan tanpa seleksi tidak sejalan dengan rekrutmen yang sah."
+ },
+ {
+  "name": "Tugas berbayar like dan subscribe",
+  "category": "SUSPICIOUS_EMPLOYMENT",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 22,
+  "pattern": "tugas like\nlike dan subscribe\nkomisi per tugas\ntugas review produk\ndeposit tugas\ntop up untuk tugas\nbonus tugas",
+  "explanation": "Pola tugas mudah berkomisi lalu diminta deposit adalah modus kerja paruh waktu palsu."
+ },
+ {
+  "name": "Rekrutmen lewat chat pribadi",
+  "category": "SUSPICIOUS_EMPLOYMENT",
+  "type": "KEYWORD",
+  "severity": "MEDIUM",
+  "weight": 12,
+  "pattern": "hubungi hrd lewat whatsapp\nlamar via telegram\nrekrutmen via whatsapp\ngabung grup telegram\ngabung grup kerja",
+  "explanation": "Perusahaan resmi umumnya merekrut lewat situs atau email resmi, bukan grup chat pribadi."
+ },
+ {
+  "name": "Biaya seragam atau pelatihan",
+  "category": "SUSPICIOUS_EMPLOYMENT",
+  "type": "KEYWORD",
+  "severity": "HIGH",
+  "weight": 22,
+  "pattern": "biaya seragam\nbiaya pelatihan\nbiaya medical check\nbiaya pendaftaran kerja\nuang pelicin\nbayar untuk lolos",
+  "explanation": "Pemberi kerja yang sah tidak memungut biaya dari pelamar."
+ }
+]

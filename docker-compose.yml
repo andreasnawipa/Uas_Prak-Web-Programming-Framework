@@ -1,0 +1,46 @@
+services:
+  db:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: trustguard
+      POSTGRES_DB: trustguard
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?isi di file .env}
+    volumes: [dbdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U trustguard"]
+      interval: 5s
+      retries: 20
+
+  api:
+    build: ./backend
+    environment: &api-env
+      DATABASE_URL: postgres://trustguard:${POSTGRES_PASSWORD}@db:5432/trustguard?sslmode=disable
+      JWT_SECRET: ${JWT_SECRET:?isi di file .env, minimal 32 karakter}
+      FRONTEND_ORIGIN: ${FRONTEND_ORIGIN:-http://localhost:3000}
+      COOKIE_SECURE: ${COOKIE_SECURE:-false}
+      TRUST_PROXY: "true"
+      SAFE_BROWSING_API_KEY: ${SAFE_BROWSING_API_KEY:-}
+    volumes: [uploads:/data/uploads]
+    depends_on:
+      db: { condition: service_healthy }
+
+  seed:
+    build: ./backend
+    command: seed
+    environment:
+      <<: *api-env
+      SEED_ADMIN_EMAIL: ${SEED_ADMIN_EMAIL:-}
+      SEED_ADMIN_PASSWORD: ${SEED_ADMIN_PASSWORD:-}
+      SEED_DEMO_PASSWORD: ${SEED_DEMO_PASSWORD:-}
+    depends_on:
+      api: { condition: service_healthy }
+
+  web:
+    build: ./frontend
+    ports: ["3000:3000"]
+    depends_on:
+      api: { condition: service_healthy }
+
+volumes:
+  dbdata:
+  uploads:

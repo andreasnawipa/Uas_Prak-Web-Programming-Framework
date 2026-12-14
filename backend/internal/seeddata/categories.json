@@ -1,0 +1,42 @@
+[
+ {
+  "slug": "pekerjaan-palsu",
+  "name": "Tawaran kerja palsu",
+  "description": "Lowongan atau tugas berbayar yang meminta biaya atau data pribadi."
+ },
+ {
+  "slug": "penyamaran",
+  "name": "Penyamaran kerabat atau atasan",
+  "description": "Pelaku mengaku sebagai keluarga, teman, atau atasan."
+ },
+ {
+  "slug": "hadiah-undian",
+  "name": "Hadiah dan undian",
+  "description": "Klaim hadiah, undian, atau bantuan yang tidak pernah kamu ikuti."
+ },
+ {
+  "slug": "phishing",
+  "name": "Phishing akun dan tautan",
+  "description": "Tautan atau halaman palsu untuk mencuri akun dan data."
+ },
+ {
+  "slug": "permintaan-otp",
+  "name": "Permintaan OTP",
+  "description": "Upaya memancing kode verifikasi atau PIN."
+ },
+ {
+  "slug": "investasi",
+  "name": "Investasi mencurigakan",
+  "description": "Janji untung pasti, robot trading, atau skema berjenjang."
+ },
+ {
+  "slug": "transaksi",
+  "name": "Penipuan transaksi",
+  "description": "Penipuan jual beli, bukti transfer palsu, dan pembayaran di luar platform."
+ },
+ {
+  "slug": "lainnya",
+  "name": "Lainnya",
+  "description": "Modus penipuan lain yang belum masuk kategori di atas."
+ }
+]

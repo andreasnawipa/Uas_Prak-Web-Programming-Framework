@@ -1,0 +1,10 @@
+node_modules/
+.next/
+.env
+.env.*
+!.env.example
+public/vendor/
+public/ocr/
+test-results/
+playwright-report/
+*.tsbuildinfo

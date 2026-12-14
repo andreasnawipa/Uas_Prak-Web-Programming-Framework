@@ -1,0 +1,163 @@
+# Jalankan: sqlc generate
+version: "2"
+sql:
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/accounts/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/accounts/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/categories/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/categories/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/scanning/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/scanning/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/practice/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/practice/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/reporting/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/reporting/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/rewards/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/rewards/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/guides/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/guides/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
+  - engine: postgresql
+    schema: migrations
+    queries: internal/concepts/audit/queries.sql
+    gen:
+      go:
+        package: db
+        out: internal/concepts/audit/db
+        sql_package: pgx/v5
+        emit_json_tags: true
+        json_tags_case_style: camel
+        emit_empty_slices: true
+        emit_pointers_for_null_types: true
+        overrides:
+          - { db_type: timestamptz, go_type: "time.Time" }
+          - { db_type: timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { db_type: date, go_type: "time.Time" }
+          - { db_type: jsonb, nullable: true, go_type: "encoding/json.RawMessage" }
+          - { db_type: pg_catalog.timestamptz, go_type: "time.Time" }
+          - { db_type: pg_catalog.timestamptz, nullable: true, go_type: { type: "time.Time", pointer: true } }
+          - { column: users.password_hash, go_struct_tag: 'json:"-"' }
