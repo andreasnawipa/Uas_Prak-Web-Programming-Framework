@@ -14,9 +14,12 @@ Aplikasi web untuk mengenali pesan mencurigakan, memeriksa URL, berlatih lewat s
 - API: (isi)
 
 ## Tim
-| Nama | Role tim | Concept yang dimiliki |
-|---|---|---|
-| (isi) | (isi) | (isi) |
+| Nama | NIM | Role tim | Concept yang dimiliki |
+|---|---|---|---|
+| Claudia Cristovani Samudra | 5803025051 | Project lead | `RedFlagRule`, `Check` |
+| Andreas Aminadap Nawipa | 5803024028 | Design lead | `Scenario`, `Attempt` |
+| Rinaldo Rizal | 5803025024 | Frontend lead, QA dan DevOps | `ScamReport`, `Confirmation` |
+| Alexander Otniel Ta'lim | 5803025014 | Backend lead, QA dan DevOps | `ActionPlan`, `UserAuth` |
 
 ## Dokumen
 - [Diagram arsitektur](docs/architecture.md)
@@ -29,6 +32,7 @@ Aplikasi web untuk mengenali pesan mencurigakan, memeriksa URL, berlatih lewat s
 - [Log AI](docs/ai-log.md)
 - [Log mingguan](docs/weekly.md)
 - [Status pemindahan ke Go](docs/MIGRASI.md)
+- [Laporan akhir TrustGuard](docs/Laporan_Akhir_TrustGuard.docx)
 
 ## Menjalankan dengan Docker
 ```bash
